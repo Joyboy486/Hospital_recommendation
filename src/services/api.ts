@@ -33,10 +33,12 @@ async function requestJson<T>(
     headers.Authorization = `Bearer ${token}`;
   }
 
-  const res = await fetch(url, {
-    ...options,
-    headers,
-  });
+  const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/$/, '');
+
+const res = await fetch(`${API_BASE_URL}${url}`, {
+  ...options,
+  headers,
+});
 
   const payload = (await res.json().catch(() => ({}))) as Record<string, unknown>;
 
