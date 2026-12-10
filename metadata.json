@@ -1,0 +1,6 @@
+{
+  "name": "AI Hospital Recommendation System",
+  "description": "AI-powered healthcare portal that analyzes symptoms with Gemini to identify the right medical specialty and recommends real nearby hospitals based on your chosen location.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
